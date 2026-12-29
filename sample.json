@@ -1,0 +1,16 @@
+{
+  "name": "sample",
+  "description": "Example data",
+  "items": [
+    {
+      "id": 1,
+      "label": "First item",
+      "active": true
+    },
+    {
+      "id": 2,
+      "label": "Second item",
+      "active": false
+    }
+  ]
+}
